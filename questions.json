@@ -1,0 +1,207 @@
+{
+  "heading": "G6_One Quantity As A Percentage Of Another",
+  "topics": [
+    {
+      "heading": "One Quantity As A Percentage Of Another",
+      "questions": [
+
+ {
+    "questionNo": 1,
+    "question": ["Express 35 as a percentage of 70."],
+    "options": [
+      { "text": "40%" },
+      { "text": "45%" },
+      { "text": "50%" },
+      { "text": "55%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["State 48 as a percent of 192."],
+    "options": [
+      { "text": "20%" },
+      { "text": "22%" },
+      { "text": "24%" },
+      { "text": "25%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["Work out 180 as a percentage of 90."],
+    "options": [
+      { "text": "200%" },
+      { "text": "20%" },
+      { "text": "2%" },
+      { "text": "2000%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Determine 0.8 as a percentage of 4."],
+    "options": [
+      { "text": "0.2%" },
+      { "text": "2%" },
+      { "text": "20%" },
+      { "text": "200%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Write 2.1 as a percentage of 5."],
+    "options": [
+      { "text": "4.2%" },
+      { "text": "0.42%" },
+      { "text": "42%" },
+      { "text": "420%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Express 4.8 as a percentage of 3."],
+    "options": [
+      { "text": "0.16%" },
+      { "text": "160%" },
+      { "text": "16%" },
+      { "text": "1.6%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["State ",{
+                        "fraction": {
+                            "whole": "2",
+                            "numerator": 1,
+                            "denominator": 2
+                        }
+                    }," as a percentage of 10."],
+    "options": [
+      { "text": "20%" },
+      { "text": "22%" },
+      { "text": "24%" },
+      { "text": "25%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["Work out ",{
+                        "fraction": {
+                            "whole": "3",
+                            "numerator": 3,
+                            "denominator": 4
+                        }
+                    }," as a percentage of 8."],
+    "options": [
+      { "text": "36%" },
+      { "text": "46%" },
+      { "text": "56%" },
+      { "text": "66%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Determine ",{
+                        "fraction": {
+                            "whole": "5",
+                            "numerator": 2,
+                            "denominator": 3
+                        }
+                    }," as a percentage of ",{
+                        "fraction": {
+                            "whole": "8",
+                            "numerator": 1,
+                            "denominator": 2
+                        }
+                    }],
+    "options": [
+      { "text": "66%" },
+      { "fraction": {
+                "whole": "66",
+                "numerator": 2,
+                "denominator": 3
+              }
+            },
+      { "text": "67%" },
+      { "text": "68%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Express 750 m as a percentage of 3 km.<br>(Hint: 1 km = 1000 m)"],
+    "options": [
+      { "text": "20%" },
+      { "text": "25%" },
+      { "text": "30%" },
+      { "text": "35%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Write 400 g as a percentage of 8 kg.<br>(Hint: 1 kg = 1000 g)"],
+    "options": [
+      { "text": "5%" },
+      { "text": "50%" },
+      { "text": "0.5%" },
+      { "text": "50%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["Determine 600 ml as a percentage of 2.4 litres.<br>(Hint: 1 litre = 1000 ml)"],
+    "options": [
+      { "text": "0.25%" },
+      { "text": "2.5%" },
+      { "text": "25%" },
+      { "text": "250%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Work out 8 cm as a percentage of 4 m.<br>(Hint: 1 m = 100 cm)"],
+    "options": [
+      { "text": "2%" },
+      { "text": "0.2%" },
+      { "text": "20%" },
+      { "text": "50%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Express 100 m as a percentage of 4 km.<br>(Hint: 1 km = 1000 m)"],
+    "options": [
+      { "text": "2%" },
+      { "text": "2.5%" },
+      { "text": "25%" },
+      { "text": "250%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["State 120 cm as a percentage of 5 m.<br>(Hint: 1 m = 100 cm)"],
+    "options": [
+      { "text": "20%" },
+      { "text": "22%" },
+      { "text": "24%" },
+      { "text": "25%" }
+    ],
+    "answer": 2
+  }
+
+]
+
+    }
+  ]
+}
